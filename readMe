@@ -1,0 +1,14 @@
+How to Setup playwright tests
+
+First check if you have npm and playwright installed on your machine by doing npm -v and npx playwright --version
+
+If you do not have it setup here is how you can do it:
+
+1. npm install package-name (install all node packages)
+2. npm install -D @playwright/test (installs playwright test on your machine)
+
+How to run the tests:
+
+There are several ways of running it:
+
+npx playwr
